@@ -32,63 +32,6 @@ The deployed interface is built as a React single-page application and uses a re
 | **Git & GitHub** | Version control and source hosting |
 | **GitHub Pages** | Static deployment and application hosting |
 
-## Application Structure
-
-The published `gh-pages` branch contains the production build used by GitHub Pages.
-
-```text
-Railways/
-├── index.html
-├── 404.html
-├── manifest.json
-├── favicon.ico
-├── logo192.png
-├── logo512.png
-├── asset-manifest.json
-├── assets/
-│   ├── css/
-│   ├── js/
-│   ├── media/
-│   └── plugins/
-└── static/
-    ├── css/
-    ├── js/
-    └── media/
-```
-
-The `static/` directory contains the compiled React assets. The `assets/` directory contains the UI theme, supporting scripts, plugins and related resources.
-
-## Deployment
-
-This application is published through **GitHub Pages** from the `gh-pages` branch.
-
-Live URL: https://amanjaina.github.io/Railways/
-
-To publish an updated production build:
-1. Build the application from its development/source project.
-2. Place the generated production files in the `gh-pages` deployment branch.
-3. Commit and push the changes to GitHub.
-4. GitHub Pages serves the updated static application.
-
-## Local Development
-
-The `gh-pages` branch contains compiled deployment files, not the complete React development workspace. For local development, use the source branch or source project containing the React application and its package configuration.
-
-Typical React development commands (run from the source project directory):
-
-```bash
-npm install
-npm start
-```
-
-Create a production build using the build script configured in the source project's `package.json`.
-
-## Project Notes
-
-- This repository branch is the **deployment output** for the live application.
-- The application is delivered as a static front end; any connected services or data sources must be configured separately in the source project.
-- Do not place credentials, private records or confidential operational data in a public repository.
-
 ## Maintainer
 
 **Aman Jain**  
