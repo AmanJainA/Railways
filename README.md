@@ -1,6 +1,10 @@
 # Railways | Railway Project Resource & Document Portal
 
-A web-based document access panel built with **React.js** to make railway project files and reference material easier to find, filter and open from one place.
+## About
+
+**Railways** is a React-based web application developed to provide a centralised access point for railway project documents and reference material. It brings available resources together in a structured, browser-based interface, making it easier for users to find and access the files they need.
+
+Users can browse the resource collection, filter documents by file category such as **IMG, PDF, DOC and XLS**, and open or download files through their available links. The aim is to make document access simpler, more organised and convenient for day-to-day railway project work.
 
 <p align="left">
   <a href="https://amanjaina.github.io/Railways/"><strong>🚀 Open Live Application</strong></a>
@@ -13,14 +17,6 @@ A web-based document access panel built with **React.js** to make railway projec
 ![HTML5](https://img.shields.io/badge/HTML5-Markup-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-Styling-1572B6?logo=css3&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-222222?logo=github&logoColor=white)
-
-## What Is This Project?
-
-**Railways** is a centralised web panel for browsing and accessing railway-related project documents and digital reference material. It provides a single, structured interface where users can locate available resources and open the relevant files without having to manually search through multiple folders or remember individual file locations.
-
-The panel is designed around a practical document-browsing workflow: users open the application, browse the available resources, narrow the list by file type and then open or download the required document using its available link.
-
-In short, this project turns a collection of railway project files into a more accessible and organised web-based resource library.
 
 ## Why Was It Built?
 
