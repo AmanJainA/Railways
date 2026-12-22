@@ -94,12 +94,6 @@ Possible future improvements include:
 
 *The items above are potential enhancements and are not claims about features currently available.*
 
-## Live Application
-
-<p align="center">
-  <a href="https://amanjaina.github.io/Railways/"><strong>Open the Railways Web Panel →</strong></a>
-</p>
-
 ## About the Developer
 
 **Aman Jain**  
